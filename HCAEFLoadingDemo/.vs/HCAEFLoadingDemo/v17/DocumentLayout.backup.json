@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\AkshithaArtham projects\\HCAEFLoadingDemo\\HCAEFLoadingDemo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{92A51A2A-2C51-416A-BD18-64BE54BDC87A}|HCAEFLoadingDemo.csproj|c:\\akshithaartham projects\\hcaefloadingdemo\\hcaefloadingdemo\\pages\\loadingdemo.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92A51A2A-2C51-416A-BD18-64BE54BDC87A}|HCAEFLoadingDemo.csproj|solutionrelative:pages\\loadingdemo.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92A51A2A-2C51-416A-BD18-64BE54BDC87A}|HCAEFLoadingDemo.csproj|c:\\akshithaartham projects\\hcaefloadingdemo\\hcaefloadingdemo\\models\\nurse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92A51A2A-2C51-416A-BD18-64BE54BDC87A}|HCAEFLoadingDemo.csproj|solutionrelative:models\\nurse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92A51A2A-2C51-416A-BD18-64BE54BDC87A}|HCAEFLoadingDemo.csproj|c:\\akshithaartham projects\\hcaefloadingdemo\\hcaefloadingdemo\\pages\\loadingdemo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{92A51A2A-2C51-416A-BD18-64BE54BDC87A}|HCAEFLoadingDemo.csproj|solutionrelative:pages\\loadingdemo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92A51A2A-2C51-416A-BD18-64BE54BDC87A}|HCAEFLoadingDemo.csproj|c:\\akshithaartham projects\\hcaefloadingdemo\\hcaefloadingdemo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92A51A2A-2C51-416A-BD18-64BE54BDC87A}|HCAEFLoadingDemo.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92A51A2A-2C51-416A-BD18-64BE54BDC87A}|HCAEFLoadingDemo.csproj|c:\\akshithaartham projects\\hcaefloadingdemo\\hcaefloadingdemo\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{92A51A2A-2C51-416A-BD18-64BE54BDC87A}|HCAEFLoadingDemo.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92A51A2A-2C51-416A-BD18-64BE54BDC87A}|HCAEFLoadingDemo.csproj|c:\\akshithaartham projects\\hcaefloadingdemo\\hcaefloadingdemo\\data\\hcadbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92A51A2A-2C51-416A-BD18-64BE54BDC87A}|HCAEFLoadingDemo.csproj|solutionrelative:data\\hcadbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{92A51A2A-2C51-416A-BD18-64BE54BDC87A}|HCAEFLoadingDemo.csproj|c:\\akshithaartham projects\\hcaefloadingdemo\\hcaefloadingdemo\\models\\shift.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92A51A2A-2C51-416A-BD18-64BE54BDC87A}|HCAEFLoadingDemo.csproj|solutionrelative:models\\shift.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoadingDemo.cshtml",
+              "DocumentMoniker": "C:\\AkshithaArtham projects\\HCAEFLoadingDemo\\HCAEFLoadingDemo\\Pages\\LoadingDemo.cshtml",
+              "RelativeDocumentMoniker": "Pages\\LoadingDemo.cshtml",
+              "ToolTip": "C:\\AkshithaArtham projects\\HCAEFLoadingDemo\\HCAEFLoadingDemo\\Pages\\LoadingDemo.cshtml",
+              "RelativeToolTip": "Pages\\LoadingDemo.cshtml",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAwFcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-29T06:21:02.599Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\AkshithaArtham projects\\HCAEFLoadingDemo\\HCAEFLoadingDemo\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\AkshithaArtham projects\\HCAEFLoadingDemo\\HCAEFLoadingDemo\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-12-29T06:17:48.536Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HCADbContext.cs",
+              "DocumentMoniker": "C:\\AkshithaArtham projects\\HCAEFLoadingDemo\\HCAEFLoadingDemo\\Data\\HCADbContext.cs",
+              "RelativeDocumentMoniker": "Data\\HCADbContext.cs",
+              "ToolTip": "C:\\AkshithaArtham projects\\HCAEFLoadingDemo\\HCAEFLoadingDemo\\Data\\HCADbContext.cs",
+              "RelativeToolTip": "Data\\HCADbContext.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAowCoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T06:17:04.772Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Shift.cs",
+              "DocumentMoniker": "C:\\AkshithaArtham projects\\HCAEFLoadingDemo\\HCAEFLoadingDemo\\Models\\Shift.cs",
+              "RelativeDocumentMoniker": "Models\\Shift.cs",
+              "ToolTip": "C:\\AkshithaArtham projects\\HCAEFLoadingDemo\\HCAEFLoadingDemo\\Models\\Shift.cs",
+              "RelativeToolTip": "Models\\Shift.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T06:14:23.792Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Nurse.cs",
+              "DocumentMoniker": "C:\\AkshithaArtham projects\\HCAEFLoadingDemo\\HCAEFLoadingDemo\\Models\\Nurse.cs",
+              "RelativeDocumentMoniker": "Models\\Nurse.cs",
+              "ToolTip": "C:\\AkshithaArtham projects\\HCAEFLoadingDemo\\HCAEFLoadingDemo\\Models\\Nurse.cs",
+              "RelativeToolTip": "Models\\Nurse.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAA0wBkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T06:13:39.26Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "LoadingDemo.cshtml.cs",
+              "DocumentMoniker": "C:\\AkshithaArtham projects\\HCAEFLoadingDemo\\HCAEFLoadingDemo\\Pages\\LoadingDemo.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\LoadingDemo.cshtml.cs",
+              "ToolTip": "C:\\AkshithaArtham projects\\HCAEFLoadingDemo\\HCAEFLoadingDemo\\Pages\\LoadingDemo.cshtml.cs",
+              "RelativeToolTip": "Pages\\LoadingDemo.cshtml.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAowFsAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T06:23:12.151Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\AkshithaArtham projects\\HCAEFLoadingDemo\\HCAEFLoadingDemo\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\AkshithaArtham projects\\HCAEFLoadingDemo\\HCAEFLoadingDemo\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAowCoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-29T06:20:02.164Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
